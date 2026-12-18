@@ -1,4 +1,4 @@
-namespace MultiCommerce.Domain.Models;
+namespace MultiCommerce.Domain.Catalog;
 
 public record UpdateProductData(
     string Name,

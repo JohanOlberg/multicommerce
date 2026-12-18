@@ -1,4 +1,3 @@
-using MultiCommerce.Domain.Models;
 
 namespace MultiCommerce.Domain.Catalog;
 
