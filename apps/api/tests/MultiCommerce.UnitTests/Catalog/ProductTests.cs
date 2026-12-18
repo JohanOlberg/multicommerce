@@ -42,7 +42,7 @@ public class ProductTests
     //price invalid
     [InlineData("This product name is good", "his product descriptio is good", -10)]
 
-    public void Construtor_WithValidParams_ShouldThrowArgumentException(
+    public void Constructor_WithInvalidParams_ShouldThrowArgumentException(
     string name,
     string description,
     decimal price)
