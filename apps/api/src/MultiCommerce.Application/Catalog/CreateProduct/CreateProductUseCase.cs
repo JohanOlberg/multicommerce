@@ -1,6 +1,6 @@
-using MultiCommerce.Application.Interface;
+using MultiCommerce.Application.Catalog.Interface;
 using MultiCommerce.Domain.Catalog;
-namespace MultiCommerce.Application.Catalog;
+namespace MultiCommerce.Application.Catalog.CreateProduct;
 
 public class CreateProductUseCase
 {
@@ -10,8 +10,18 @@ public class CreateProductUseCase
         _repository = repository;
     }
 
-    public async Task ExecuteAsync(Product product)
+    public async Task<CreateProductResponse> ExecuteAsync(CreateProductRequest request, CancellationToken token)
     {
-        
+        var product = new Product(request.Name, request.Description, request.Price);
+        await _repository.AddAsync(product, token);
+
+        return new CreateProductResponse(
+            product.Id,
+            product.Name,
+            product.Description,
+            product.Price,
+            product.IsActive,
+            product.CreatedAt
+            );
     }
 }
