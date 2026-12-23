@@ -51,3 +51,5 @@ dotnet test apps/api/MultiCommerce.slnx
 Catalog persistence and API endpoints; configurable variants and inventory; admin UI; customer storefront; order lifecycle and checkout; payment and shipping configuration; deployment and automated delivery checks.
 
 These are planned capabilities. Current implementation is intentionally focused on the catalog foundation before expanding into checkout or retailer rollout.
+
+See the [delivery roadmap and milestone completion criteria](docs/ROADMAP.md).
